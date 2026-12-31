@@ -1139,7 +1139,7 @@ wheels = [
 
 [[package]]
 name = "flask-admin"
-version = "2.2.1"
+version = "2.2.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "flask" },
@@ -1148,9 +1148,9 @@ dependencies = [
     { name = "werkzeug" },
     { name = "wtforms" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/08/86/92b2f706fa49a06a546381e809d84a082f70fe782f6f2d50a72e185422ae/flask_admin-2.2.1.tar.gz", hash = "sha256:08b4b6b63d2100598add70c1dc9a695f484e3c16c894c09ac70af26acb26a87d", size = 5155446, upload-time = "2026-09-21T06:11:08.902Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/4f/d6/7a310df0571b71d7e80a320195a3a7e575ee7097898479f8a4f6b2d16a0c/flask_admin-2.2.2.tar.gz", hash = "sha256:37f2b165dfc1c8864a43a56ef94c710e595a21fd46a37181a68c9cf3d29c60fb", size = 2207848, upload-time = "2026-12-27T17:12:49.395Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/af/a6/7adc0885b5178d13b7b7ee72b8999a808163f382f156dc864b9e2fd1dec5/flask_admin-2.2.1-py3-none-any.whl", hash = "sha256:a0533fd1968543fc621733316bb9c30774b501c119816f1e83d7dcedacb99895", size = 6067393, upload-time = "2026-09-21T06:11:06.542Z" },
+    { url = "https://files.pythonhosted.org/packages/d2/25/7e43c73d382e49b53df01d9e0496cce6d35050bf32f495f4734d651592d1/flask_admin-2.2.2-py3-none-any.whl", hash = "sha256:7f6f77a71c66ce10cdcff2ed024419dc01e9115a6131b8c38b65803a604f68d5", size = 2496464, upload-time = "2026-12-27T17:12:47.647Z" },
 ]
 
 [[package]]
