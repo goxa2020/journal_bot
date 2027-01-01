@@ -1155,7 +1155,7 @@ wheels = [
 
 [[package]]
 name = "flask-babel"
-version = "5.0.0"
+version = "5.1.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "babel" },
@@ -1163,9 +1163,9 @@ dependencies = [
     { name = "jinja2" },
     { name = "tzdata", marker = "sys_platform == 'win32'" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/30/e0/59258195b6d6e689b18ff3bc601923d9af6292bc281af1e4271d05555049/flask_babel-5.0.0.tar.gz", hash = "sha256:78e65b171b44b8dcdfb4cb6f78c9604cf7dcd37b9dae183bb0f2b0a16e2b097b", size = 12677, upload-time = "2026-12-26T07:16:49.375Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/17/2c/be7e999debed2ee80e9383cf83117f6de5ec6fd7e60e3913ee224d6092e1/flask_babel-5.1.0.tar.gz", hash = "sha256:9ea855835be0da8661783e6ddf2c3c6ae88ada8fd217f87b7a00d0c404d4952c", size = 13091, upload-time = "2026-12-28T23:12:20.274Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/43/ea/584a5aca2d553a2db0d8b782ef958ac2228c48a3f39dd74af5b1c05920f5/flask_babel-5.0.0-py3-none-any.whl", hash = "sha256:dec73f1d4646db7945c51721d005e76b6e4b4f8b2213132a8a5b40a675f53062", size = 11512, upload-time = "2026-12-26T07:16:48.431Z" },
+    { url = "https://files.pythonhosted.org/packages/23/94/4ba795090b77b12d641f6838533343d45a69c99c59da531a96ea566f395f/flask_babel-5.1.0-py3-none-any.whl", hash = "sha256:22063b31581fff3639324ec16ab7a49a04a68cb579565b996a45bc79d0ee8839", size = 11708, upload-time = "2026-12-28T23:12:19.512Z" },
 ]
 
 [[package]]
